@@ -1,0 +1,8 @@
+{
+  "name": "Verdant Echoes",
+  "description": "A top-down pixel dungeon crawler featuring animated CraftPix dungeon halls, traps, levers, chests, enemies, and classic RPG pixel UI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

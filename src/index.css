@@ -1,0 +1,113 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #181722;
+    font-family: "Silkscreen", monospace;
+    -webkit-font-smoothing: none;
+  }
+}
+
+.pixel-art {
+  image-rendering: -moz-crisp-edges;
+  image-rendering: -webkit-crisp-edges;
+  image-rendering: pixelated;
+  image-rendering: crisp-edges;
+}
+
+.font-pixel-display {
+  font-family: "Silkscreen", monospace;
+}
+
+.font-pixel-body {
+  font-family: "VT323", monospace;
+}
+
+.pixel-outline {
+  text-shadow:
+    0 2px 0 #1b130d,
+    2px 0 0 #1b130d,
+    -2px 0 0 #1b130d,
+    0 -2px 0 #1b130d,
+    2px 2px 0 #1b130d,
+    -2px 2px 0 #1b130d,
+    2px -2px 0 #1b130d,
+    -2px -2px 0 #1b130d;
+}
+
+.pixel-panel {
+  background-color: #e6d5ad;
+  border: 4px solid #4e341e;
+  box-shadow:
+    inset 0 0 0 2px #8a6239,
+    inset 0 0 0 4px #c7af7d,
+    0 6px 0 rgba(16, 12, 20, 0.72);
+}
+
+.pixel-panel-wood {
+  background-color: #6b472a;
+  border: 3px solid #2c1b0e;
+  box-shadow:
+    inset 0 2px 0 #956841,
+    inset 0 -2px 0 #452b18,
+    0 4px 0 rgba(14, 10, 18, 0.72);
+}
+
+.pixel-btn-green {
+  background-color: #4aa374;
+  border: 3px solid #1c3a2a;
+  color: #f4ffec;
+  box-shadow:
+    inset 0 3px 0 #76cb9d,
+    inset 0 -3px 0 #2f6e4e,
+    0 4px 0 rgba(14, 10, 18, 0.75);
+  transition: transform 80ms ease, background-color 100ms ease, box-shadow 80ms ease;
+}
+
+.pixel-btn-green:hover {
+  background-color: #5bb786;
+}
+
+.pixel-btn-green:active {
+  transform: translateY(2px);
+  box-shadow:
+    inset 0 2px 0 #76cb9d,
+    inset 0 -2px 0 #2f6e4e,
+    0 2px 0 rgba(14, 10, 18, 0.75);
+}
+
+.pixel-btn-green:focus-visible {
+  outline: 3px solid #f7dc84;
+  outline-offset: 2px;
+}
+
+.pixel-btn-wood {
+  background-color: #7c5231;
+  border: 3px solid #29180d;
+  color: #f5ecd7;
+  box-shadow:
+    inset 0 3px 0 #a8764c,
+    inset 0 -3px 0 #4e311b,
+    0 4px 0 rgba(14, 10, 18, 0.75);
+  transition: transform 80ms ease, background-color 100ms ease;
+}
+
+.pixel-btn-wood:hover {
+  background-color: #8f603b;
+}
+
+.pixel-btn-wood:active {
+  transform: translateY(2px);
+}
+
+.pixel-btn-wood:focus-visible {
+  outline: 3px solid #f7dc84;
+  outline-offset: 2px;
+}
